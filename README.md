@@ -18,9 +18,11 @@ A community-driven browser extension that restores missing and censored video ga
 
 **Missing a cover?**
 
-If you find a game whose cover is still missing or censored, please report it in this Backloggd list.
+This extension is specifically designed for games marked as [**"Restricted"**](https://backloggd.com/about/adult-games#restricted-games) on Backloggd.
 
-Community contributions help expand the database!
+If a game is marked as Restricted but its cover is still missing, please report it in the project's community thread or Backloggd list.
+
+If a game is not marked as Restricted and has no cover, you can contribute directly by adding one to [IGDB](https://www.igdb.com/).
 
 **Credits**
 
