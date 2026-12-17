@@ -4,7 +4,7 @@ A community-driven browser extension that restores missing and censored video ga
 
 - Restores censored game covers.
 - Covers are loaded from a remotely hosted community database.
-- New covers can be added without updating the extension.
+- New covers can be added without updating the extension, just ask me and I can add it.
 - Supports Backloggd game pages, backlogs, wishlists and search results.
 
 **Installation**
@@ -18,7 +18,7 @@ A community-driven browser extension that restores missing and censored video ga
 
 **Missing a cover?**
 
-If you find a game whose cover is still missing or censored, please report it in the project's community thread or Backloggd list.
+If you find a game whose cover is still missing or censored, please report it in this Backloggd list.
 
 Community contributions help expand the database!
 
