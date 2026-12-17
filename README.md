@@ -9,7 +9,7 @@ A community-driven browser extension that restores missing and censored video ga
 
 **Installation**
 
-1. Download [**Backloggd-Cover-Fix-1.0.0.zip**](https://github.com/DonWeaso67/backloggd-cover-fix/releases/tag/v1.0.0) from the Assets section below.
+1. Download [**Backloggd-Cover-Fix-1.0.0.zip**](https://github.com/DonWeaso67/backloggd-cover-fix/releases/tag/v1.0.0) from the Releases section.
 2. Extract the ZIP file into a folder.
 3. Open your extensions in your browser.
 4. Enable Developer mode.
