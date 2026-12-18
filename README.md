@@ -26,4 +26,4 @@ If a game is not marked as Restricted and has no cover, you can contribute direc
 
 **Credits**
 
-Developed and maintained by DonWeaso.
+Developed and maintained by Don Weaso.
